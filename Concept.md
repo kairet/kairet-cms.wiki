@@ -12,6 +12,7 @@
   - PHP >= 5.4.0
   - OS: Linux / Windows
   - Database: see above
+  - Webserver?
 - Dev-environment
   - Staging server
   - Travis-CI
