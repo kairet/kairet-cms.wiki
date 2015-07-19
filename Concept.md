@@ -36,3 +36,6 @@
     - Github
   - Administration
     - Implement in all frontends or only in this backend?
+- Maintenance
+  - Installation script?
+  - Version update
