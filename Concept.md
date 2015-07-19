@@ -1,0 +1,38 @@
+- General
+  - Separation between frontend and backend (-> not the user backend / administration menu)
+- Modules / plugins
+  - The application can load plugins at runtime that conform to an interface / an abstract base class
+- Database -> PDO with global configuration file (db-passsword, etc.)
+  - MySQL <- local development with XAMPP + MySQL
+  - Postgres
+  - MariaDb
+  - (Filesystem)
+  - Firebird
+- System-requirements
+  - PHP >= 5.4.0
+  - OS: Linux / Windows
+  - Database: see above
+- Dev-environment
+  - Staging server
+  - Travis-CI
+  - Unittests
+  - Composer
+- Features
+  - Adminstration
+  - User management
+    - User groups
+    - Permissions
+    - Delete / Add / Edit user
+    - Register
+  - Content management
+    - Navigation (-> categories)
+    - Module(s) per category
+  - Modules
+    - News
+    - Imagegalery
+    - Calendar
+    - Twitter
+    - Facebook
+    - Github
+  - Administration
+    - Implement in all frontends or only in this backend?
