@@ -37,6 +37,7 @@
     - Github
   - Administration
     - Implement in all frontends or only in this backend?
+    - Errorlog
 - Maintenance
   - Installation script?
   - Version update
