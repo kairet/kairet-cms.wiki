@@ -1,1 +1,1 @@
-[![](diagrams/kcms.png)](diagrams/kscms.png)
+[![](https://raw.githubusercontent.com/wiki/kairet/kairet-cms/diagrams/kcms.png)](https://raw.githubusercontent.com/wiki/kairet/kairet-cms/diagrams/kcms.png)
