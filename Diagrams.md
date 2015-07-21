@@ -1,1 +1,1 @@
-![](/diagrams/kcms.png)
+[![](diagrams/kcms.png)](diagrams/kscms.png)
