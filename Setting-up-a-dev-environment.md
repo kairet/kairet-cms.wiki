@@ -44,4 +44,11 @@ $ cp Config.template.php Config.php
 $ vim Config.php
 ```
 
+# DB-Setup
+You will also need to create a local database that KCMS connects to. Chose any of the supported ones (recommended MySQL) and adjust the config file accordingly. Create a new database named `kcms` and execute the following command in the application root to set the schema:
+```
+$ vendor\bin\doctrine orm:schema-tool:create
+```
+
+# Done
 You can now use the application by navigating to `http://localhost/my/path/kairet-cms/app/public` (might want to set your web root to this path).
